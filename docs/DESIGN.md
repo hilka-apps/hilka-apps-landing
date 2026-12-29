@@ -120,6 +120,8 @@ Shadows: none, except under app icons and the phone mockup.
 - **Legal documents:** same left edge as every page (`.wrap`); only the reading column is
   limited to 720px. When the body falls back to the other language it is wrapped in
   `lang="…"` with a note above it ("available in English only").
+  Supported Markdown (`DocPage`): `##` sections, `###` subheadings, `- ` lists, `**bold**`,
+  links and pipe tables; a wide table scrolls inside its own box.
 - **404:** `[locale]/not-found.tsx` inside the site layout — "Nothing here." /
   "Тут нічого немає.", a lead, a primary home link and links to the visible apps.
 - **FAQ:** hairline accordion, ink plus/minus; on the app page it spans the full
